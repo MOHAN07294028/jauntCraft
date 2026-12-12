@@ -12,6 +12,7 @@ import {
   Table,
   Typography,
 } from 'antd'
+import { Plus } from 'lucide-react'
 import { Highlight } from '@/components/site/primitives'
 
 const { Paragraph, Title } = Typography
@@ -133,6 +134,9 @@ const RegistrationDetailsPage = () => {
                 <span className="text-coral">Registration Details</span>
               </Title>
             </div>
+            <div>
+              <Button type="primary" shape="round" icon={<Plus size={16} />} size={'large'} />
+            </div>
 
             <Button className="bg-coral text-white hover:bg-coral-hover" onClick={() => router.push('/dashboard')}>
               Back to Dashboard
@@ -143,7 +147,7 @@ const RegistrationDetailsPage = () => {
             <Alert
               type="error"
               showIcon
-              message={errorMessage}
+              title={errorMessage}
               style={{ marginBottom: 16 }}
             />
           ) : null}

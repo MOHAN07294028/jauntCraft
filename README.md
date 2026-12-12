@@ -4,7 +4,7 @@
 - to start code locally
     use **npm run dev**
 **DATABASE**
-- If create new Table schema -> should push the schema use this command
+- If you create a new table schema (including the bookings and tour tables), push it to the database with:
     **npx drizzle-kit push**
 
 

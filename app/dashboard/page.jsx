@@ -12,11 +12,25 @@ const FEATURE_CARDS = [
     key: 'bookings',
     title: 'Bookings',
     description: 'Manage and track customer bookings in one place.',
+    path: '/dashboard/booking',
+  },
+  {
+    key: 'booking-calendar',
+    title: 'Booking Calendar',
+    description: 'View scheduled tours and booking details by travel date.',
+    path: '/dashboard/calendar',
   },
   {
     key: 'experience',
     title: 'Experience',
     description: 'Create and manage customer experiences.',
+  },
+  {
+    key: 'tour',
+    title: 'Tours',
+    description: 'Create and manage tour packages.',
+    path: '/dashboard/tour',
+    adminOnly: true,
   },
   {
     key: 'registration-details',
